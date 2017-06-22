@@ -1,0 +1,1 @@
+DHCP是「 動態主機配置協定」(Dynamic Host Configuration Protocol)。 DHCP是可自動將IP位址指派給登入TCP/IP網路的用戶端的一種軟體(這種IP位址稱為「動態IP位址」)。這種軟體通常是在路由器及其他網路設備上執行的。依照預設，你的GateLock路由器設定為使用DHCP，因此您無須手動指派永久IP位址給網路上的每個設備。建議您不要改變這項設定，這樣您的個人電腦就可以被辨識為DHCP伺服器。(http://www.spring.url.tw/internet/internet_02.html)
