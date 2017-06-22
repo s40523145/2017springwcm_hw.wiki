@@ -1,0 +1,1 @@
+NAT是Network Address Translation的縮寫。NAT是用來將已經註冊的IP位址轉換到私有的IP位址，簡化IP位址的管理，以便讓企業內部的網路連到外部的網際網路，而且甚至不需要有註冊的子網路(http://www.netadmin.com.tw/article_content.aspx?sn=1411130002&jump=1) ，在使用virtualbox建立虛擬主機時，IP位子是屬於私人IP然而想要使虛擬主機連到outsidenetwork就需要NAT技術了，使用靜態NAT是指將私有IP位址對應到公有IP位址，並允許內部網路的電腦使用公有IP位址連線到網際網路，而這裡所使用的對應方式是採用一對一的方式
