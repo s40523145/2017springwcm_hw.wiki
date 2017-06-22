@@ -1,0 +1,1 @@
+DNS的全稱是Domain Name System，他就像一個IP翻譯器 例如網址www.nfu.edu.tw他就會翻譯出他的IP位子。
